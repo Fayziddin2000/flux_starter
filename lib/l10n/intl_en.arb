@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "flux_starter",
+  "productsTitle": "Products",
+  "retry": "Retry",
+  "errorGeneric": "Something went wrong",
+  "errorNoInternet": "No internet connection",
+  "errorTimeout": "Connection timed out",
+  "errorServer": "Server error. Please try again later",
+  "errorSessionExpired": "Session expired. Please sign in again"
+}

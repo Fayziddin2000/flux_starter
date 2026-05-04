@@ -1,0 +1,33 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumising and lengthening effects.",
+      "price": 9.99,
+      "discountPercentage": 7.17,
+      "rating": 4.94,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Essence%20Mascara%20Lash%20Princess/thumbnail.png",
+      "images": [
+        "https://cdn.dummyjson.com/products/images/beauty/Essence%20Mascara%20Lash%20Princess/1.png"
+      ],
+      "brand": "Essence",
+      "category": "beauty"
+    },
+    {
+      "id": 2,
+      "title": "Eyeshadow Palette with Mirror",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades.",
+      "price": 19.99,
+      "discountPercentage": 5.5,
+      "rating": 3.28,
+      "thumbnail": "https://cdn.dummyjson.com/products/images/beauty/Eyeshadow%20Palette%20with%20Mirror/thumbnail.png",
+      "images": [],
+      "brand": "Glamour Beauty",
+      "category": "beauty"
+    }
+  ],
+  "total": 2,
+  "skip": 0,
+  "limit": 30
+}

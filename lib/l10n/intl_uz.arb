@@ -1,0 +1,11 @@
+{
+  "@@locale": "uz",
+  "appTitle": "flux_starter",
+  "productsTitle": "Mahsulotlar",
+  "retry": "Qayta urinish",
+  "errorGeneric": "Xatolik yuz berdi",
+  "errorNoInternet": "Internetga ulanish yo'q",
+  "errorTimeout": "Ulanish vaqti tugadi",
+  "errorServer": "Server xatosi. Iltimos keyinroq urinib ko'ring",
+  "errorSessionExpired": "Sessiya muddati tugadi. Iltimos qayta kiring"
+}
